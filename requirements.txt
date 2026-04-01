@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.2
+requests>=2.31
+scikit-learn>=1.4
+catboost>=1.2.5
+datasets>=2.18
+pyarrow>=15.0
+sentencepiece>=0.2
+torch>=2.2
+transformers>=4.39
+accelerate>=0.28
+
